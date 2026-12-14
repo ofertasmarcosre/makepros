@@ -1,0 +1,6 @@
+{
+  "name": "MakeAgenda Pro",
+  "description": "Agenda profissional para maquiadoras com link da bio, sinal via Pix, ficha técnica da cliente e confirmação no WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

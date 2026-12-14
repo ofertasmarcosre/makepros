@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">MakeAgenda Pro</string>
+    <string name="tagline">Agenda, sinal no Pix e link da bio para maquiadoras</string>
+    <string name="nav_dashboard">Início</string>
+    <string name="nav_agenda">Agenda</string>
+    <string name="nav_requests">Pedidos</string>
+    <string name="nav_clients">Clientes</string>
+    <string name="nav_finance">Caixa</string>
+    <string name="nav_more">Ajustes</string>
+    <string name="action_preview_bio">Ver Link da Bio</string>
+    <string name="action_copy_link">Copiar link</string>
+    <string name="action_whatsapp">Enviar WhatsApp</string>
+    <string name="action_book_now">Agendar horário</string>
+    <string name="action_approve">Aprovar</string>
+    <string name="action_decline">Recusar</string>
+    <string name="action_save">Salvar alterações</string>
+    <string name="status_pending">Pendente</string>
+    <string name="status_awaiting_deposit">Aguardando sinal</string>
+    <string name="status_confirmed">Confirmada</string>
+    <string name="status_completed">Concluída</string>
+    <string name="status_cancelled">Cancelada</string>
+    <string name="status_no_show">Falta</string>
+</resources>
